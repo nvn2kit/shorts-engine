@@ -1,0 +1,51 @@
+{
+  "name": "the-locked-door",
+  "scenes": [
+    {
+      "file": "scenes/hook.mp4",
+      "id": "hook"
+    },
+    {
+      "file": "scenes/clue.mp4",
+      "id": "clue"
+    },
+    {
+      "file": "scenes/reveal.mp4",
+      "id": "reveal"
+    }
+  ],
+  "audio": {
+    "voiceover": "audio/voiceover.wav",
+    "voiceover_start_ms": 400,
+    "voiceover_volume": 1.0,
+    "music": "audio/music.wav",
+    "music_start_ms": 0,
+    "music_volume": 0.2,
+    "music_fade_in_ms": 500,
+    "music_fade_out_ms": 800,
+    "effects": [
+      {
+        "file": "audio/sfx-creak.wav",
+        "start_ms": 1200,
+        "volume": 0.9
+      },
+      {
+        "file": "audio/sfx-whisper.wav",
+        "start_ms": 5400,
+        "volume": 0.7
+      },
+      {
+        "file": "audio/sfx-sting.wav",
+        "start_ms": 9600,
+        "volume": 0.85
+      }
+    ]
+  },
+  "subtitles": {
+    "file": "subtitles/captions.srt",
+    "font_size": 64,
+    "font_color": "#FFFFFF",
+    "outline": 3,
+    "margin_bottom": 220
+  }
+}

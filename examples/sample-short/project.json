@@ -1,0 +1,29 @@
+{
+  "name": "sample-short",
+  "scenes": [
+    { "id": "hook", "file": "scenes/hook.mp4" },
+    { "id": "build", "file": "scenes/build.mp4" },
+    { "id": "payoff", "file": "scenes/payoff.mp4" }
+  ],
+  "audio": {
+    "voiceover": "audio/voiceover.wav",
+    "voiceover_start_ms": 200,
+    "voiceover_volume": 1.0,
+    "music": "audio/music.wav",
+    "music_start_ms": 0,
+    "music_volume": 0.25,
+    "music_fade_in_ms": 300,
+    "music_fade_out_ms": 500,
+    "effects": [
+      { "file": "audio/sfx-hit.wav", "start_ms": 400, "volume": 0.8 },
+      { "file": "audio/sfx-cheer.wav", "start_ms": 2200, "volume": 0.7 }
+    ]
+  },
+  "subtitles": {
+    "file": "subtitles/captions.srt",
+    "font_size": 64,
+    "font_color": "#FFFFFF",
+    "outline": 3,
+    "margin_bottom": 220
+  }
+}
